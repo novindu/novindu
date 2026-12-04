@@ -14,6 +14,16 @@ I'm a vibe coder: I design the systems and Grok builds them. ForgeNova is a one-
 - **Apps (Luminova Labs):** BetaForge and Anchorly, in progress.
 - **Books and kits (Durable Foundations Press, as Kael Voss):** *Vibe Coding for Beginners* and the Vibe Governance Kit.
 
+## Read-only system map
+
+A live, read-only map of the whole system (agents, build lanes, health, alerts). Screenshots below are redacted.
+
+![3D system map](images/system-map-3d.png)
+
+![System map](images/system-map-1.png)
+
+![System map tiles](images/system-map-2.png)
+
 ## Security and IP protection
 
 - A vulnerability watch every 6 hours checks new CVEs and malicious npm, PyPI and MCP packages against my installed stack, with read-only scans.
